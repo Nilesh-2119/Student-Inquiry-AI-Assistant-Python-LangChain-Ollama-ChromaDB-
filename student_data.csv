@@ -1,0 +1,6 @@
+student_id,student_name,course,total_fees,fees_paid,fees_remaining,timetable
+101,Amit Sharma,Python Full Stack,35000,20000,15000,"Mon-Wed-Fri, 6 PM - 8 PM"
+102,Riya Patel,Data Science,45000,45000,0,"Tue-Thu-Sat, 7 PM - 9 PM"
+103,Sahil Verma,Web Development,30000,10000,20000,"Mon-Fri, 5 PM - 7 PM"
+104,Neha Singh,Java Backend,40000,25000,15000,"Sat-Sun, 10 AM - 1 PM"
+105,Rohan Mehta,Machine Learning,50000,30000,20000,"Mon-Wed, 8 PM - 10 PM"
